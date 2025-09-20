@@ -1,0 +1,32 @@
+.country {
+  border: 2px solid salmon;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 0 20px 20px 20px;
+  background-color: black;
+  height: fit-content;
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 1px 1px 1px salmon;
+}
+
+.visited-bg {
+  background-color: rgb(4, 4, 46);
+}
+
+.btn {
+  background-color: rgb(4, 4, 46);
+}
+
+.wrap {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}

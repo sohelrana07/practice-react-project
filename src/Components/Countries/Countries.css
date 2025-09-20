@@ -1,0 +1,52 @@
+.countries {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 0px 20px 15px 20px;
+}
+
+.visited {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 20px;
+  row-gap: 5px;
+}
+
+.border {
+  border: 2px solid salmon;
+  border-radius: 20px;
+  padding: 0 15px 0px 15px;
+}
+
+@media screen and (max-width: 576px) {
+  .countries {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .details {
+    margin: 0px;
+  }
+  .visited {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    column-gap: 0;
+    row-gap: 0;
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width: 1024px) {
+  .countries {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .visited {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 0;
+    row-gap: 0;
+  }
+}
